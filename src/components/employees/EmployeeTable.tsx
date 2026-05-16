@@ -5,9 +5,9 @@ import {
   type ColDef,
   type CellValueChangedEvent,
 } from "ag-grid-community";
-import { useDispatch, useSelector } from "react-redux";
+import { useSelector } from "react-redux";
 import { getAllEmployees, updateEmployee } from "../../apiServices/APIServices";
-import type { RootState, AppDispatch } from "../../redux/store";
+import type { RootState } from "../../redux/store";
 import GenericTable from "../common/table/GenericTable";
 import "./EmployeeTable.css";
 import Button from "../common/button/Button";
@@ -18,9 +18,7 @@ export default function EmployeeTable() {
   const {
     data: tableData,
     isLoading,
-    error,
   } = useSelector((state: RootState) => state.employees);
-  const dispatch = useDispatch<AppDispatch>();
   const [editedRows, setEditedRows] = useState<Record<number, any>>({});
   const [undoRows, setUndoRows] = useState<Record<number, any>>({});
   useEffect(() => {
