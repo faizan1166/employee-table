@@ -1,0 +1,53 @@
+.generic-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.generic-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.generic-btn.primary {
+  background-color: var(--primary-btn);
+  color: white;
+}
+.generic-btn.primary {
+  background-color: var(--primary-btn-hover);
+}
+
+.generic-btn.secondary {
+  background-color: var(--secondary-btn);
+  color: white;
+}
+.generic-btn.secondary {
+  background-color: var(--secondary-btn-hover);
+}
+
+.generic-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.generic-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-icon {
+  display: flex;
+  align-items: center;
+}
+
+.btn-label {
+  line-height: 1;
+  white-space: nowrap;
+}
